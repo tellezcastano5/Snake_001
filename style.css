@@ -1,0 +1,17 @@
+
+
+
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  height: 100vh;
+  margin: 0;
+
+}
+
+canvas{
+  border: 2px solif #fff;
+  background-color: #111;
+}
